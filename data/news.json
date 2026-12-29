@@ -1,97 +1,48 @@
 {
- "generated": "2026-12-29T17:30:01.750Z",
+ "generated": "2026-12-29T22:38:29.757Z",
  "sections": {
   "local": {
    "title": "Tacna",
-   "items": [
-    {
-     "title": "Exitosa Noticias. . 🔴🔵 #MeganiñoEnElPerú ⚠️🌧️ | La activación de una quebrada provocó el colapso de parte de la plataforma de la vía Costanera, en Tacna. La afectación se registra a la altura del kilómetro 99, en el distrito de Ite, donde el tránsito vehicular permanece restringido.\n\n📻 95.5 FM\n📡 6.1 señal digital abierta\n📺 Movistar: 34 SD - 734 HD\n🌐 http://exitosanoticias.pe - Facebook",
-     "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNSUJGQVNzOU55d19jRlFFcEYtbE1UQ1dZWjZuMlhueklFc1YxRFNfMXVYdlFhOTRMSEJzZ0p1TVhCVERDczNCUDk5eEFnZWhiVzN5OHRvZWRMS0lOZ0xrN3IxdnJ6eGhCV3kwOGI5Q0t2cWVJbXZaMWt3ZzZNWnNLa1h0b0xoX0R3UFlEUDhfV3JHSUtzSXR1bUlQVFRwYmdTNmdKVlRvUE1CcGNhY3c5aGg1RW5vbDhpNUd5c0RIMDdVUzdNRWFFMURuTkZxbEJzbVAyY2JDV3VYd0dTaW5EWTF5MFRJaXJfS1Z1X0tVQ0s0VUcwb05XOWJn?oc=5",
-     "source": "Facebook",
-     "date": "2026-12-29T13:47:38.000Z"
-    },
-    {
-     "title": "Tacna registra en una semana casi el doble de lluvia que en dos años - radio uno 93.7",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQVB6Vjc2U0tpWUxTWHhFQl8zVUtXVXFNaE15TnQydWdBYjJwT0VJMld1WU9PX2FpTUctNXIwQ0FIeDFOSTZjZllaSF9pSEZRY2hDal9DeGRPcWhNYy00REF0NkNETWNjdWg0X3drazhadHh6MnRzNHkzdXNOUklCUV9kWDFGRGtULURJcWtxUDYwSnR2bEthTk9KcGxocFVOejhidnJQVmk?oc=5",
-     "source": "radio uno 93.7",
-     "date": "2026-12-29T16:15:21.000Z"
-    },
-    {
-     "title": "Huaicos y lluvias golpean Arequipa, Tacna, Lima y La Libertad mientras Senamhi alerta precipitaciones hasta el 31 de diciembre (VIDEO) - El Búho.pe",
-     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNQ214aVpRUU9jRmwwbTEwWFJrNHJEOVRBZUFOV2FjM2FnQWxQSW1SZHNJNUhrVWZBNEpJb3lOeHZHaGd4ZEM0dk1ZLW5kS1ZyWmpVWC1UOEVBMDJUcXNCMzlBSlk3Zld5Z3BCSEpEeFFTY2JuWEhjYkREclczM3ZjdER4dVZYbkFDVUh1WnM0eDdQaFMtWWEzREJkOE53Wm03RUxFMkZfWk1Tb211MVdmelotZUdtU0xHbXNVOEhFczNUTmlBRzhLdlNwWEN3OUd2d2pKUFdjbk5GZmpaRXdPejFTVWJSVmhscXRvcG1B?oc=5",
-     "source": "El Búho.pe",
-     "date": "2026-12-29T15:47:08.000Z"
-    },
-    {
-     "title": "Lluvias de fuerte intensidad en Tacna inundan calles y viviendas de la ciudad heroica - Agencia Andina",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTy12M1d6THhBOFF0NzhTendoLUJXMFFvSXVSOHlkUURvNnQwdmZvcjgwMXczTXg3ZHpnTzVsRUI0UEI3dHgwUlNRWHppR2JuVk1tLW5RRDZ4QVJIYWlCelh1ZDVDVTZlYy1iZ0Mwekp1SzYzbV9wX2pCcVJwdnZMbHd1V2FPVnZNa1NpWURJb1NDVGFNeGNGOGxmNVhZNnJjTzV2bnRDdlVfd01kLU5MQnBDNVVaSXpXTFdYWGM5M2E?oc=5",
-     "source": "Agencia Andina",
-     "date": "2026-12-29T04:20:09.000Z"
-    },
-    {
-     "title": "Tacna: Defensoría del Pueblo exhorta a autoridades a atender de inmediato emergencias por lluvias y garantizar derechos de la población afectada - Defensoria del Pueblo Peru",
-     "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOb0hTaEh6clM2WFZBa3hUR0VqZzREeENCb2FCeDFpMExJVU4wZUU4MmZ0LUpEOWFpV1hkR2hQb21tVG5fT085WEtRSF9laldXNGF3N01DMTQ4NVExbWs3M2c3X01pRC12UE90bGRRdzBYVmxaVjJUTXJQM1ZHNzNqOGtuRkF6SXllUUhJamNtOFRNa2ZXeDA4aUpHU2M3ZHBFWkh2LUl3ZHByRlh3QW5EOGM3NTRnTlhwSXJITUQzSTUwdnJmRWZ6aGhTWkxFRHotUmUxQ3F1aktsY1dQVndBMXpKTjBQbUpNRGxmLTl0SmtZSG1scHVkLWZTekNjbWdzMXc2WQ?oc=5",
-     "source": "Defensoria del Pueblo Peru",
-     "date": "2026-12-29T00:54:50.000Z"
-    },
-    {
-     "title": "Tránsito interrumpido entre Tacna e Ilo por... - Panamericana TV",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOS2pPRTh0YlFFQ09oTmx3bGNWRm1QS0F6Y2dabXdaSFFISTN5dDZNWjd5bEwxbWZqdm0waURMUndJRkRJU1IyNkZxZG40a2FGbVVLS1pRZDJFZ0NvaUxwTDJrRnI5RkNPeHVCY2N1Q2VsREkyMlh6ZnFhSkRoTzUwbGs4bzhMbkw2MDNsdTFNNXhIbzJ5ZUJKRXE0cG1yNUdkMHMxbG1WdS1sclRp0gGyAUFVX3lxTE8zcHNlSkY2RFZIZG9INmtlWHdSLTdOclJqWnhqckhyTHNiZTRrRnRGQ3BzTGV3SlBVVUNnZEd6dkJNcTlMQlkzRUhPSzg5VU9FWUJZTGJCWEJaeUhrQnY4aFI4eTZqbWRfSDVJaGp1Smxmd0Q0dGZRWWgwc2xBNUtzM0s3Uk5KWnJNbkJGbE9jZkhhc3c5Y3ppWjVYMnhWSnNxdmJHdk1XdFpvM280d1JlOUE?oc=5",
-     "source": "Panamericana TV",
-     "date": "2026-12-29T14:00:42.000Z"
-    },
-    {
-     "title": "Tacna: Intensa llovizna inunda calles y vecinos colocan sacos de arena para proteger sus viviendas - Canal N",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE92Nk5ETXZUdXJUVVlaUzRjWkFIQ3JYQUhfelNjMlNqMUFpNEtfc3dNYUozcWt5Z0Judk5lMkNkRG4xU3V3akZuWEwtRzJUSmF3cERFMVFZRWFDSTlJWUhLaGFYVFRtYjdHTGZVVmJjTmhRMDN1NUxsVVdWallCcXc?oc=5",
-     "source": "Canal N",
-     "date": "2026-12-29T02:48:09.000Z"
-    },
-    {
-     "title": "Huaicos y lluvias bloquean vías en Arequipa, Tacna, Lima y La Libertad; Senamhi alerta hasta el 31 - Diario Ahora",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZFJyZUVvcUltMVJfcG1BMHRZbnZ2ZmFORFhNdmNOb2xRRGpReG9fbWR6aHNNaVNsb0pDdWFwWUFPb1h5QW9teEprM2kwR3pEVHFGcjJxb2ExdWxCekdpX0E4d0hVWXlGSGl1bTVUMVdvcW9OdGZzY1pRVDhTODhIcDRnNlhacVgzaDBvMjNn?oc=5",
-     "source": "Diario Ahora",
-     "date": "2026-12-29T16:21:35.000Z"
-    }
-   ]
+   "items": []
   },
   "nacional": {
    "title": "Perú",
    "items": [
     {
-     "title": "¡Emergencia en Piura! Varias personas varadas tras colapso del puente Pariñas ante lluvias constantes [VÍDEO] - RPP Noticias",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONnhDNlRWS1Z5enk4WWFUZFJhZUlHMmZuQ3EzeWhKM1VYWXFYdFlUdThUbmU4S3hDOF91Q0M5TWR4cWF1S2NweWF4VGJSTnh0bXpjOXNLRVZEVEhpVnJGdWNiRXEzMTJGMEY5azlKM1ZmRmRyRzdEMUJaZHlxZ202eDl5eU9DM1VqQ012Z2ljZ2N2bV80Y2VuUnZlX0VZN19nY1BXam85UEVlblVGeVJVbEYyNlYyZGxFT0w4aHlzSV9CTm8?oc=5",
-     "source": "RPP Noticias",
-     "date": "2026-12-29T15:39:24.000Z"
-    },
-    {
-     "title": "Estados Unidos LANZA ATAQUE contra Cuba: FUERON 32 BOMBAS | VIDEOS - Perú 21",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNDdSWHY4V1VXSmJuakh0S3pVb095U0tIQXFBMnJNUWt4MnROdFNfQ0dFN3M3ZlZwVC1BT29rSFllNEp1WnJVeUR5ODYwUFRmOC1YUk5CTU1jb2hocThMU2YxTG1XRDhCWFFpVnhNNS0tYjB3M0FFdENrNzhzakRDb3czSlAwVno3LXN2VVlvc1QwbS1NTGZraEV2aEZkX2d4RlBWU01pY0U?oc=5",
-     "source": "Perú 21",
-     "date": "2026-12-28T09:09:19.000Z"
-    },
-    {
-     "title": "Una intensa llovizna cubre varios distritos de Lima durante la mañana de hoy, 29 de diciembre - Infobae",
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPS3lHd0daRWQ4bmJTWV9tdXZqT0FWM2dnYkprbE5iUHVjdHJDRDZDMjlaNUxTUXZWY01OajdlLWY2ZUpRZ0REOXBTVWtBd01CZ0JFSjZhVUE2am5uNy1ocUtLdGl0NkxEYmN4VklQMDA4NEdjVHZuZFFGck85YmZycUJUMGF3Y2xwR2VDNzBXRlBsNEQ2bk1BU0pwM09ndmRzWHkybTFYRDlHNVU1NzhBUl9YZDhGdFNMcEhqNUg2dWVCX2VJb01PUTdLR0FId9IB6AFBVV95cUxOYTdPSHkwcHM0d3NtZGxtZnVjOTFfVmRFQkhZZlRsM19URWcxYW9sNWVSVGZ0bTh2V1ZVMU8zUXpETzJmcGVibHczcHdlZXprUl9DTWZXSl9RTnVRNFNNZjdIVlZGN2Uyald0SFV4STRQVVJOdnVjeUZENC1UQVJsSHQxSHpnSDEwa2tGQ2E3LWRpa3gyMFBiWW9VWHY5Zy1QX2JCZUF6QVVDNm1rUGZSQWhWTnJhanBDTTllNjJ3VkNfSUJ6MzRkaG1qQ2VuY1RLc1ZpZnI5cy1ac3IybmdEa3pPdUc2M3Zp?oc=5",
+     "title": "Lluvias en Piura dejan aislada a Talara: colapsa puente Pariñas y dos quebradas bloquean la Panamericana Norte - Infobae",
+     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOX2pqNjYwRkRhZFByYjV5WG55d2FKLTAtQkVEVGk4Y1FwOUl1cGFkS0tCV1o3S21nQXdMcEg2NWkwdlUweE8wQXY0NXc0Vll5RE1EZFplVFNzaHBVSEpCcWMzZTdMdTkyWFh6Q2J1SHcxVzdIbERlRWJRUlN6bVhiNG84NUtwMEpmZFQ3NlJCWGNQLWJVd3JRMWplUUJ6NERPNWM0M3pjTDdDX0VCQ195NTdWWWx4cWJleFlPWE5UREs4UWNUWFN6WmtLSEVWdnpJTUx6WE1mTHByVUZQbVFwYjFfcV_SAf8BQVVfeXFMUHlvQ2lGYms4RWhNcXozNDMyZERvcUxCcWlHSDlQYmgzMFBqdmxnQldFRkFHNlZvS090cU9WZnUtaVhyY2hIRzU3YmJUdElRMzAydjVIU09laC1ULWpxXzQtSVBWNG1rU2J4TEs4NVRVLWJRZERPQ1FNNVJVN0liUmMyTk9kZXhVc1laRVpMUEdDZjk3QU5tWElITGhHQzAxTGowY0tOMUJfS2VLWkFMNTVNaHhvM1NWdlA3cnpUREFGLVg4ZlhaYzR4dnV4c281cHpwcWxHejNMMXlDZFR2TVNZZWE3eGN5T3BzUUFxbVpXUmpLRF9CbG8tMkFHVnZV?oc=5",
      "source": "Infobae",
-     "date": "2026-12-29T15:35:00.000Z"
+     "date": "2026-12-29T17:01:00.000Z"
     },
     {
-     "title": "Colapso de la Panamericana Sur en Arequipa podría prolongarse hasta 30 días, con pasajes de S/300 y productos más caros - El Comercio Perú",
-     "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQNmxSeEtsNEVYQkI0bGF5SmtmQzhkeTE3MzlYNjBvenpEdFR4R3dhQVZMSWlqMUEzaEtJRDhkNEF3VkFEZzNnNWdwRTNiU2pEcXNYSGpoelY4NG1kemtEOGRsVVo4OGxtd2NyRTNoMlNrQWprX0xwVzFmX3Z2NlhSTDJERHAxdl91SnU1amZINmFMMEVEM1ZKYmpueFlDQy0tYmtSNC1PeVNyRFpxTzZnT2hjcHNyeU1rSDVNMVNhaHpJUTg1T1NhbVY0M0g3RkY1UUlNTC1HdkhpRVhZU3NYWU1RaGNta05aNEdZTWRXaV8?oc=5",
-     "source": "El Comercio Perú",
-     "date": "2026-12-29T14:28:17.000Z"
-    },
-    {
-     "title": "Fujimori adelantó que capacidad del río Piura era 4.000 m³, pero con 1.640 m³ hoy la ciudad está riesgo de inundación - La República",
-     "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNdHNGNVJGam0yUTV2Q2ZnZW5ETW1wNTBuS3RqenlWemtMTmIxcjM5QkJCdU1zSmNKWFRFY1cwYTFkdnBuWVBVVlRULVhnN2ZKQ25aSkNfdEJ2WDEwMk9KQ1J0YUtCeTh6bDg3TUxzTG1LanJXeG1kTGlYM1BHRnV2d3JqdFN4YUZkNmZvMVpNQkdKaTNvSEFjek9YdEUwX1JXOW0ta1R4Vl9Ea2R1UmliWXY5dlFEN0V6bVVlbXVTVjIycEktd1ZOamo2TC1nNVV1RFdKTnoyUUZsUV96MkxWWVB2WlkxSVg1UVU5NjBYT1hpMDZBRmlJUTZqY9IBgAJBVV95cUxOOFpHMjlmTndPXzBZVklHMW9IczMxV2FpcGVxend3eHRBaGRQbm5GTUxqeFZTMUhvLTVKbWw2aU1OSTVxN2dTQV91Zm96VTlxNFBUd3FKR0lmQVRYd2M3Rl9zN2c0MFhBdmtzaGpTWkFxeFdvZl9HR0l4ZUVkS25GOU1UNGp3U1hiUHhTRGUyUS16TUc5LUZKdDFBRGZKUjE4UlRISFdHaTd3YjJHZllJaGY1VkxfNXdxVmdPamtESlY1NGRMRDNMYXdRZEZsMHhqaFBVa05hUXNIQWhoOU1nY3F2cGFnRDJDX3hhUnI5MW5BSVRGb1dLM1E4blRUQkxw?oc=5",
+     "title": "Gobierno de Keiko Fujimori autoriza que gastos de empresas eléctricas sean cubiertos por los usuarios ante el FEN - La República",
+     "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOX0pHVElQM0JQOV9IWFhkYkJkSnRfc1JUUzFraHlIRlR1bzFjRFZtQk1LSDByZGFvbENXSjhkMG1Fbno5amdUSmdCLURvV05hVzFIYjNCRGMzd1JON2Z4ckVpYmVVMWs3Y1hTcHVoaWdSUFpaWGlWdmh5TDRFOTFuSlVzS3lqdU53UlZGbHpmem9PQ3dHbjRlMUgwZm9Wb21nUnZlVHFySTFWdFY0SWJVdXV1S0daeFR1aDZHNGFVS2lpOW9mR3AyYlI1WnlaM2hXWTZzQVdlNFU2X0UyVkxXblIxN2xaS0dLSXI0cUVuVUZhWHZtVzFtcE9OYldoNWdXTktoUk93QUUzYm1PMmROdEE0cFrSAZoCQVVfeXFMUEdpTTBWdG5ZNV9MaFluWFl0dm5rYzV6S3RXU0M0Zlo5NzVpSkV5ZXBMSmpxaDg1M0trLUxJbFBpMXh4UEd0UExSV2NFT0pfSW9qMFAxNzJSWE02ZUt0VFRZdGxNVHNGbi1wdVprVDFLZnVpWXJsc3NUMEp5SWZ3M0tDN0pLWGdhbUQ3NE56cDdoRDBGcFVrbS1nQnFJazJ4WmRPLWhHQUVqWlNkeS0yS2w3Qy1UTXMtdFNLcWlqQUFMVjNaNm9vanltTlVPcW1wcHJocGdGOGVZMEpOMUdpRVdFcHNwWWxwQlJlV1JfZXBYUy1yM3JPYzR1UXY5VFBkeTROZng2ZzZ4MndMUVcyWW1aOC1USHdFVUxR?oc=5",
      "source": "La República",
-     "date": "2026-12-27T18:36:06.000Z"
+     "date": "2026-12-29T02:19:49.000Z"
     },
     {
-     "title": "Perú exhorta al gobierno cubano a iniciar una transición que ponga fin a un sistema \"que vulnera libertades\" - RPP Noticias",
-     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNUjBrSUpPemt6dkJ1a3Q4XzRGcWFDbGNINTRScHNTNzlLZzVkVDVfU2xUSlNOOHFCZjRNUktQYng2ZnRBTDh4N24wSnY0VTNUSkNxZUoxUTRWZElqLTE2ZTFwamNXWkpPU0dRM2l4dHhEUjhqYTFLNEM2LTRYRG5jdnR5YW12QU16a0NEQkJIeDFEQkRnam1EODlFZTYwMGZTMi1HN2p0UFJnSV95Sk51UGpWSHAtSy00VV84eTUtSFpDT3FSdlZ3cXUzaTVkWmc4emgxR3VoOEFFeUtHM2l1dzByalEwZGdUVi00?oc=5",
+     "title": "3 de los momentos más tensos de la turbulenta relación entre Cuba y EE.UU. - BBC",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9rSE5hUXh1blBxamlrbDZJa1FKVUt4TDFENXQ0NTI4MTZCUmFpb2RkUjdpZWNCWUtXa3hJZDRlTFZBMGF4QlRtaVdVelBfd043dEw1WkdLUmVJV19C0gFiQVVfeXFMTnpyZjBqc3lac1RpZjkxU25adjV3bWtwNGFWbkdjcHUtLXUzTU1PV1RXWHBRNVFYT2Z3dFdTVlIwQ1hHSG04a1A2OFoyaXBJczNKQzVBemZXazJuYmZ5UnVSQnc?oc=5",
+     "source": "BBC",
+     "date": "2026-12-29T17:42:11.000Z"
+    },
+    {
+     "title": "Fenómeno El Niño EN VIVO: evento meteorológico golpea distintas regiones del Perú - RPP Noticias",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMUo4TUViZTJnOHNCN2UxNnB4bV9IVkw0N2pvTzdGa01nZjNSa0hhUngtODRtT2VDbGVPZ05Tc0N0ZXFKSGZmREhzdjhtSXBoVUdUZEZOM0JmdnVyLXI3S1hsVkQzanA4Z2R6aE1NZGdZYXprRGpvWmc5YVRXeExxaTcwanNSWmFWU3RPRnc2by16VzZkcXhVaGp6a1c1YjYzeTdnNlZqUTlaWkJ5cUhKQWN1bktxLWxQV0hnRkpB?oc=5",
      "source": "RPP Noticias",
-     "date": "2026-12-28T16:56:54.000Z"
+     "date": "2026-12-29T20:55:06.000Z"
+    },
+    {
+     "title": "SENAMHI prevé que el caudal del río Piura continuará en aumento en las próximas horas - Plataforma del Estado Peruano",
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTWZBMjRFR0g4WkhzNFVoZUx5VnZpdnE5dGh6NTFpMVZONkZuX3hVTFF5ZjJZNjN6T2QwMEhZLTlEZTVRbXVvV2hYOVdGSTAtY2tGMWM4N0Y1SklfWm81LTRwZWhrbzhsRWc3MHRaLVhwY0QzRV9IUEJnQW9wbGlBUGtfSjdMeG9yNmhvNVhlanVsWEJYS09PeFd6Sk9sMHBjSjdORVZIeEdGWnlvcFVrYmxHUTVMTmhHYncxc2o5Wl9Jb0ZIMjR2TUk3Nll1ZXJ3N1ZaSDFDdS0?oc=5",
+     "source": "Plataforma del Estado Peruano",
+     "date": "2026-12-28T22:31:34.000Z"
+    },
+    {
+     "title": "Keiko Fujimori ofreció una conferencia de prensa desde el COEN sobre acciones frente al Fenómeno El Niño - RPP Noticias",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPaE5vekVmUV9VaU9DUW1TTzdEdHB4VlJJRGVHOXhxSnZoR0t3Ymk2aFI5UWFPMVB0aFZ6TlZmeTlFWllOTWsxYmYzR21KXzNJRUUxQWRPQUE3b2NXenVibDVuc0l2U0Z1by1aSXd0YVM1QmcwVk96RUFBUkRCdzBWUVR0VXVFMnhHSDhjOU9WSzBKQ0NxNG5vRlMxTnY3VWVKM0JJc3RpR28zNWhNS1FrdXk1OHQ2Z3NzOUt6d1BEdVVlMXFFVy1SNUdjSGVDeWZEVHRrMEJ6aFoyUQ?oc=5",
+     "source": "RPP Noticias",
+     "date": "2026-12-29T19:03:34.000Z"
     },
     {
      "title": "Vacunación contra el dengue en Perú: Minsa iniciará dosis para médicos y militares el 15 de enero - RPP Noticias",
@@ -100,10 +51,10 @@
      "date": "2026-12-29T03:33:23.000Z"
     },
     {
-     "title": "Son 79 los postulantes para el nuevo TC: Desde un excandidato presidencial hasta dos abogados de Pedro Castillo - El Comercio Perú",
-     "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPYk40Y2l0MlViWWcyT1gwdTVTSk5aVVpIV25aekRpZHJoSXNlQ0pqdnRSQTVSTVVncXNCQ2NiNTRGQWlrSGhucWxFcmtudWhsWkJ5MW5OZDY1V2tfaFFqTzUweDFyRnpJU0MzWXJwRk1sYy1ucHZzTWhOZEFVWTBtTnFpMkdQOFFZc1RSZ1BkMTF0S0ZzWHpiU2FFbjhWcy1Vb2lzRFNfdjFZN2hXc1NqWVp1YTgzc0pRUm93SERNcVhvQkR3bS1FcWdmemFtTm84NGRxdDV4ZllwR2haaUNBcFRyTWJSRDE1Y25ndl9RcXhNWDhpbGxQMWtyS1gxZ9IBkgJBVV95cUxQN1VEdkd2ZDgwTXRxU0Y1ajhDeU9pSjZET2VzMmw2NkJyMG44aHd1UzlMNF9NNUtVSHV1YjFhd1RBdWVYb3VVaTloZEc3TWJkQjZjdkhuZS01eGwyUGs2SGF0bVd2NWEtaFljcUptX1ZSZlFod3RRUVpWc3RKZjRuTGROVlZfQ3B3cVRyeFJ0UmRRR1pnb3FUN0hmSlE5U1dGVFFRa18tX3dRYUYxLVd2UTVfV2pBQlpacVlsQUpFZjVzUE10cmt1SGJpc2ZJZFpybDVBVE9Oekk0a0loYWxfdkYwN3RZbERTUElmWGd0cl9EbzQ0N05YRHZjeUtTYTBsUkxOQ0x6c3liNGVLZDFsbUx3?oc=5",
-     "source": "El Comercio Perú",
-     "date": "2026-12-29T16:28:55.000Z"
+     "title": "Tren Lima-Chosica inició pruebas técnicas con recorrido sin pasajeros entre Chosica y Monserrate - RPP Noticias",
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNWV8xWlMwb1NLa0ZNd0Nqb3JtVk1FSm1nWm93RFB5b1I4WHVGSHlGRktYZHlFbk5kdXM1YmNzNE8xeTJaYktVcWdsN1NNVXVYQUE1ME53R3pTUFc3bThGVWtKT2UxdlNYRENaNHZlaG11Y3otQWlqdUdlSlVoQTk5bi1rRE1pVXkwbzdFNy1GUzE4aFRWOHdyQzF6V0VKMTlCMVluYTZSVkVxaGxNUk5PdnpGU3ktRnRNdmxXSWRRUVRmTVpJUW95MWc4QzdITVVMdHotak9qWUJROVU?oc=5",
+     "source": "RPP Noticias",
+     "date": "2026-12-29T18:13:54.000Z"
     }
    ]
   },
@@ -111,28 +62,34 @@
    "title": "Mundo",
    "items": [
     {
-     "title": "Cuatro cazas, bombas pequeñas y mal tiempo: así fue el \"meticuloso\" ataque de EEUU a Cuba - RPP Noticias",
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSzJoV2NWWmxWY1Vsbl9XTUhpbFlGM3owNG9ib1VsbHJ4U0hCSk5ZbHpmREM1dVo4RGNIbVlNLWhPTmVRVG9SMHY1VW9VRGtyRmR0d05uSEd1WlJlaUVoMnRNZ2dRdWFWRVZQS2VyVFNmd0JKUkk4YnFURFFVTmFRQmQzQU81SndtcGY2SmZoeWtORTN6d3p3TFk4LU1JaDFKZDk2VmZOMlAyWVF5ajdQOXpLS3p0ei1xamZZMTBKcFFFZ1ZZZ3F0NDd5d09vQQ?oc=5",
-     "source": "RPP Noticias",
-     "date": "2026-12-29T05:31:42.000Z"
+     "title": "En directo | Cuba ante el Consejo de Seguridad de la ONU: \"No renunciaremos a defendernos al precio de cualquier sacrificio\" - France 24",
+     "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQcUZ6VExxOUwtRmVyTTJ6Nm1NbzViTjBXUWRWVFpPVFFYaUN6RkdWQ2Z6cW9fQkNnSEgyU2puQURGLVVRR2hLRTR2d05oOEF6QklDYzhnT29jT0FOMmNRdWpIVFNhRjF4V0pJVDI2MzBTNjRENG1mdGxiWE5TWGxqbkk1Q05NTE5fQ3ZzOV9HVUVTeGVNY0R0SnZic003UEZxanE3cWJyZDhiM05PRTVBUkJfQ0FyZ2pJUmNuZ3JBUXFmekZfLXdPZEo4UUpuTjhNUVVxWFBpRWppeUlTRWRVQzMzclRlQ2Zta0JDOC1rUlQ4QVk3VlZCRFRfNFJLRmN0VFJJ?oc=5",
+     "source": "France 24",
+     "date": "2026-12-29T13:42:42.000Z"
     },
     {
-     "title": "Raúl Castro prefiere morir antes que ser capturado por EE. UU. y habría dado una orden a su familia - dw.com",
+     "title": "Raúl Castro prefiere morir antes que ser capturado por EE. UU. y habría dado una orden a su familia - DW.com",
      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeUVNd0RQRG1IVDYwUkZtb2NJXzFZVnB2a1lPQWloSk1pS0p6a1FvaWVsTjJ4dmR2aWxfSHdMRmNpcmFPUG16NFhfODJVOU5Nc0Fnc1FQeU9MWnNTb2Q5R2JTajAzYUhjNkt0cXdLdGQwSE1wQm5IeThPaEIxdmhMVjdNQm5WQ1BjOWtVbi1UdVZndnVfOS1hLXBVSVZocGZNTTFIN0d5ajg5LVhBQjNqMEN30gGyAUFVX3lxTFBlZDVaUldIN0lxeG1vVFdpUWdubDZvZm1IN3hPaVZCbl82dXhCeVlrUHlCaVEzM0lQb0pvcjZxOUt5N3ljTXJIVHZjdmRRc3hwZ1Jpb1Y1cGVkYl9KR0xXbV9ScTJEMElJck9KTnoxY1dXdEl1Q2hHQ3h4MXR2UFAzRVJoTVNHOUFDQ2NhbHN3UmswbnRyVXMtWjcyYWlsSUVpM21Yb2V1VUNjLUx2N0tCNFE?oc=5",
-     "source": "dw.com",
-     "date": "2026-12-29T11:56:27.000Z"
+     "source": "DW.com",
+     "date": "2026-12-29T12:27:02.000Z"
     },
     {
-     "title": "Cuba detiene al opositor Manuel Cuesta Morúa horas después de los ataques de Estados Unidos en La Habana - El Comercio Perú",
-     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPeGZxTnd5eVFsX0tCcU5yZkV5MWhPelFNbWhhbVVIQnd0QmxqakJqYTd1SFBnaTRjMWdPVGNEWjYxY1BGVFlYaGxkTzA4ZVhyUGw2cjhneXRpMzFBQW1vbXczMGdXaC13Z2RQV2VEODVKRDBKczE4RDc3dGE3b2ZNeHhobVFZVXMwV3lGcmNhcm5jNFhvV3E4X192ZWtKZ0p2MGNLQ2VKLVhzbUYtMVZZLS03Ti1GWW9rcXJaS1VlLWNSemZpVFMySm9jVk55QU9PZVRhMTNzZ3laYUNPZS1Ha3hJMmZka1RXODgw0gH_AUFVX3lxTE56QTQzeGRGMHJJUjNobTcyVkJfemd3MGxQcEVwaEZqUnBMZnhFWXVQcXVPSkw3S2JfdVlXM0JaRWt2R1hFRlRJVFE1SUh2aDF2MDFhYlRxVlJtQWpqZnFnQThMSEZfZGZPT3FBaFpGZkpoOUx4U0t2QkkwYldxR0dGSkpsWjZCZmJMcTdqb1NXRDF4TW1taVY2LUJmd0pnSFU2dWVQVnpqVmkzZmRIRXhKdnJNU3d4Wk5Lc1FqSTNwV1NHcEphcVlzRFVwRmpDRk9uSUJFdXE3QUlzaTBkWjFveUstckRGSUR1X2dpcmZHd1FWakN0UE9FZndCQ1ZOQQ?oc=5",
+     "title": "Latina Noticias, edición mediodía: encuesta de hoy, 29 de diciembre - Latina Noticias",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaUxLWV90d3ZiRmNiX1l4ejAxSTl3eGIyV2JzV2s2WmV5eWk1N2JGVEpTZzFVQ2I5UTVGZ0F2VGZrbnFZSFJpTXc3WTN6NFZoT3VnN1JfelpLZTIxRzN0Qk9aOHZzQ2VHNnRZVDA5cnV1UXpyczZqWnRIZzJ2STEyMHI2dDdWd2hJYUlZRndRTFRQTVYwOFFLRV9kSXdJTm1BcWVHS0E5LU91aGNDSXc?oc=5",
+     "source": "Latina Noticias",
+     "date": "2026-12-29T17:00:51.000Z"
+    },
+    {
+     "title": "«2026» del Papa León XIV: misionero entre la fragilidad y belleza del mundo - Vatican News",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVlJ0SXV1RW00anhVYjZ6bEFZYXhneDIxdWFfV2FVWTVyZTB5eWlOa1Q0QmRxNjJiNlZWLVBwTEQybC1OMDhUODJlQVVoYUtId05idkpyU3dwRHBNdDl4UUkwdVU5NWdnVjdKLTNMTmprMllNS3ZhN0FLckRUSkpXRk9SVnVMRFV4RkFDNTdqeWwtZmVSZ0tUWjlBbzZkLWYtR3BKRkhkU19iZw?oc=5",
+     "source": "Vatican News",
+     "date": "2026-12-29T11:04:51.000Z"
+    },
+    {
+     "title": "Las 100 mejores frases de Año Nuevo: mensajes emotivos, deseos y dedicatorias originales - El Comercio Perú",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOXhSaXowbW9taTgzTFVITlZVVmlWazJ4NHNmQTQ5WDhlSi1KZlVuY2YyMEdxT0dUcmlwSEFFV3F0U3o4TDk5bVY1ZWF5QUd6cmRsT1FkS0xVZy10MFRGNWVHTjdwb3p6TDV0TDBXLUJhRTF3QmtPTmN5Y1pVVmo2SkdDRHBBWTQ2ZWR4bXAtclhYX2lMR0JnaU45REpzREhsYUtGaTBDYkZqUE1YTlJRV0JYOTFCV2hWNTVEZ1lCY1M5NlR0bUYyUE1RY1N1aWZGVU5oZDJncVlUdw?oc=5",
      "source": "El Comercio Perú",
-     "date": "2026-12-28T12:39:03.000Z"
-    },
-    {
-     "title": "EE.UU. exhibe su poder militar mientras Trump evalúa un posible ataque contra Cuba - CNN en Español",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbWEwUGg1b3pDN3hOdjJLNG1uUUZRbXhhZE11OGhLa18zbGxfSlNHVVZyY3hhNG1KazdqejdVSVNxSnJMaXBFT0x6bzIydTNKZEI2N0tSMmUxbWY2T3NRNEFKSThOSVEzWVVOQml1Y04tMGZQYVNzVDM5UF9hZkpwdWczNnNvZlF6M1hBOGFQb1Q?oc=5",
-     "source": "CNN en Español",
-     "date": "2026-12-26T21:48:00.000Z"
+     "date": "2026-12-29T17:10:00.000Z"
     },
     {
      "title": "Casi el 95 % de su superficie se encuentra bajo el Pacífico: geólogos terminaron de cartografiar un continente de 4,9 millones de km² - La República",
@@ -151,12 +108,6 @@
      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBoWFBIY1N0TnhaV0JUUEtaSnZqODlzU2Z3ZkV5UDl5YmdXTFMtUkFJU0ZyMjBmNEliZDJPd3Ywd0FFdWhvMXJ4YUtmZU92SnM2T2U1eG9fV256bVdNX3JCWE5LLWhGdXBJQTFwMGR4Tzg4YWJZ?oc=5",
      "source": "Perú 21",
      "date": "2026-12-28T13:54:48.000Z"
-    },
-    {
-     "title": "Donald Trump, presidente de EE.UU.: “Rubio presentó a líderes cubanos nuestra visión para lograr un futuro nuevo y libre para el pueblo” - El Comercio Perú",
-     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOM2R2SW0xV1MyczJlR2FfdVNqVXNadUtQMWxIRmxoamgyTHZrYjJDX1NEdUxCU0VpQnFTN21UMTFpU2cwSjM5RExMWld4V3hCNmp2QmtTNG1XREJBQmxnQTcyd1hTMlYtanBicGw1R2IyeXB4VkZKQ1RaY1RFNHdfSkY5S013UFJtLVc4ZEM1TXoxbEtLYlh6YWFINTZoUFJzMnFGQld0aWxrdmJsMjhDZFozZmZTRDBfRU50Y2Q3Q0IxOFZPaXFSdDVyQS05RTFjU1gtNEJ3d2FqVW5KYkxxZW05Yks4dkVGQnpycUlB0gGCAkFVX3lxTFBFTDRucUtENm5oSmZXVHAwMVN1d1dGNzNDbm5yTlQ2WDVHLVBma19xT2VNRWozWEt3QTZXS0VYNlZMaDU3d3hsZUMwQlZGSTdJNlUzY0ZaQXFQZ0F5alRoeUxwYi0yQnI5S19OS1ktcWN1MVgtMllndDVybkEyaTROc1FQcGl0UEdjQ1ZsbmtURl85S21xRzJ5ZExnbGhseXg4RWV2Mzl0YVFuT1l2UDg3cGhnazZBcDAzUnVVQ21FVXVUbkQ3TlA4b3Q1LUlvVnV1U0lnbzdLYXZZODRaMDlJT21mZ1BWQXRUTTFxRF9tLVFQSWUwZC1PZ0FwS2pBNjRSdw?oc=5",
-     "source": "El Comercio Perú",
-     "date": "2026-12-28T16:03:45.000Z"
     }
    ]
   },
@@ -173,7 +124,19 @@
      "title": "Perú puede sumar hasta 1.8 millones de toneladas de cobre mediante proyectos estratégicos: exministro de Energía y Minas - Energiminas",
      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9xZnB4b2hWRE9KT0xrVjZCMXFlMWRYZ1A2ZU9TdmxCWU90ZFhLTU15amVVQTVpZ1dGellQbDRQN0VvWmhIbnBBcG1QVEI0S19XUms1UGZIVWJmTGFrMzdMOEpNQzhlQ29kek5lS2k4YmxZRXNKWnVxUTNB?oc=5",
      "source": "Energiminas",
-     "date": "2026-12-29T16:33:26.000Z"
+     "date": "2026-12-29T16:32:58.000Z"
+    },
+    {
+     "title": "¿Qué ocurre durante la parada de una mina que produce más de 400 mil toneladas de cobre al año? - Infobae",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUEZJQS1UNTQ2S0d1eHJnVmRUQjQzQjRJNmVNcU53cTZZRnJKZTRUdnRWa21Uem1IT3lZbFdiSXJFN2FwZjdaeUtaeDZUejVWUi1PeTZMOEpjUHBRTUtyN2stTkZfVTBtOTl4RGRYWjBpSHp1VFpxR2VSYTQ4VS1PZUVMSXhOcVZtZm5TTEFpUkNZbnpjZXIxYWNFWWJTZVVFSEc1SUdzNTlCeVBBcjJaSmtTeEx3OWJCODNMbVkxV2szTXJsVUExYlZkeFRQQTDSAeoBQVVfeXFMTXp4V3d5emdiYmY5NlNVZ2lLbWlWZ1pvOURJSUo1SGg0a2tXZU9qcFJMeEEwbV9TTmZqR0Q0SUVnYVJHdE5oaGlRVWFibFNVbzBMTklxLTV0UlFnMEtQTFFqQkVwcUdLc3c0MUExZVFCTWRLTko4WlNwSWlER1JUUkNqX2xlMzcxMlFXUUFURUF2R0xSeUd6VkU1VWkwaWVsVlBkdTFqcENUTldzai1rajdpSkN0cF9XUnl5WUpUYkRJYlN2RGJlbmxILW9XT3FCV2tQRE82T1Zzd2xHQWJlRG5uZUg0Z2F6Yk5n?oc=5",
+     "source": "Infobae",
+     "date": "2026-12-29T18:21:00.000Z"
+    },
+    {
+     "title": "Empleo minero en Perú llegó a 305.353 trabajadores en octubre y marcó su cifra más alta de 2026 - La República",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOW5MQUtUckN0VEpSUGh1MExZS3BGVE4yQ0l0SEY2d1lCa0dhemZ4YUtlcnZTejN5b2ZneUFCUDVUTnhfV05fVmdxNkRBNzJ1ekxUZmFWeFpJWlpyT1g0cGFUV3F4eUJWRHZmOWhmM1lYV200N1drUGNOdGRJUHdYV3praWFmekp0eENQTDJfLW4wNFl2QWs1LVFQR0hGN0UxaDFFTkUyaHNQckpxb3dUWVJpWlBiMEhxaE5LM0ZOaWU2aXE4OGRJYkRTSy1QZw?oc=5",
+     "source": "La República",
+     "date": "2026-12-29T20:52:04.000Z"
     },
     {
      "title": "Proyectos mineros y agrícolas peruanos podrían impulsar crecimiento económico al 5% - Reporte Minero",
@@ -188,22 +151,10 @@
      "date": "2026-12-29T16:09:45.000Z"
     },
     {
-     "title": "Tras Torre Rosales y la ciudad aeropuerto, Grupo Flesan busca nuevos sectores para crecer en Perú - Gestión",
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQa3dueDhoQXM1WmR3U3g1Q1Naa2Nab3cyQkN6MFlEa3ZYMEs0Ri12RTVsSHdBZjc5ZmdNaU1rcWlJNWhxSVhWSWo5OUZBZ1FLdU9HeUEyVmVOSDRfcElldU9mU1ZMRUVvWW81V3Ffbm5aRVZidEdBN0tyb3Nva1dranNhVTVLUS1YR0FzN0s0RnNXeXhINnRRNm5aUDFnbmFhRmN5bDhJbnBFS0oyTGMtVThCNTN4YmJsbXJ0S0cxVkdTcC1oMGR5b25MTkh3Zw?oc=5",
-     "source": "Gestión",
-     "date": "2026-12-29T14:20:47.000Z"
-    },
-    {
      "title": "La mayor minera china de hierro en Perú logra ampliar la habilitación de su puerto en Marcona por silencio administrativo - Revista Minería & Energía",
      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPUGN2eVZNNW0xUDZOdlNDY0g3RU1iMGgxWDhWM0l5QkFWbDNlYXhMRkNzcUR4RWN1dHN4Sy13b2F2TTdyWTVYUVNFclNXTHllVWUtX0xhVW9oTF9UZHg1Y05LdFVTRVdESndMbXlSUmZOR1k2VEtSV1JGaUpXZVA3T0t6Xy16bmFJaElrYlljWWswMkpjRERIVXlHb0NxbjA3TmJGeWZLbGsza3F1R0REdGs5dkVmYTlhRUdLa3F1VUVReWwweElobkNlaUpFazNMQmhkQVBFSnl0Mkh6RHN6NlVidw?oc=5",
      "source": "Revista Minería & Energía",
      "date": "2026-12-29T13:43:47.000Z"
-    },
-    {
-     "title": "Ausenco: \"Certeza jurídica pesa más que invariabilidad tributaria en la minería de Perú\" - BNamericas",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUUU4ZDhQYVdGd3NnTjFQcTRnczFVbVhDUzJiVFlScmpHdTdPTkF0M2dMaEYwcHR4cWpFdWtWZkVsd2J3N1VTU3ZVZ2ZfNmhINjk2aVdQX01XN1IzUWRKNFlCbEx4X2ZFUU9uRW84WkxkZDlNc1paSUdaczVCdFF6cThwRzBRQ015bkNITzJ5VFBka2VNb3NIZGxibVRoUXYwT3Q1MVJ2bkVXZ2tPN01ZM0hob0NMSmRHVXlWVnBKYTdRWXFQS0E?oc=5",
-     "source": "BNamericas",
-     "date": "2026-12-29T00:29:24.000Z"
     },
     {
      "title": "Exportaciones mineras de Perú se disparan al tercer trimestre en medio de precios históricos del cobre - BioBioChile",
@@ -217,10 +168,10 @@
    "title": "Robótica",
    "items": [
     {
-     "title": "400 robots humanoides lavan los platos día y noche para aprender unos de otros. - Vietnam.vn",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPb2tVRkM4dVZkMnQzRVQtcHdFX2l2S2tLWXkxakZLWVFGcDhXeTc1cGtBWXZPUHlNcnA4TnBSOHROamJFeHQxdjhoYjFzWGVWel85Slh2Zk5RazQ4UnhzclhVdjBtWHUzX2RtYlR4TVRidUg1Y2Zzbjl0UDF5YU1vT0hFN1JaV2lrdllOdl95YzBWZw?oc=5",
-     "source": "Vietnam.vn",
-     "date": "2026-12-28T04:35:48.000Z"
+     "title": "WonderDuck: el pato robot que puedes entrenar - PcDeMaNo",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5HczdUOVJvVmE3Qm15cVdfaE9rRkZwMC1PZzdnenQ5REUwMFpaZ21pdm9rakYzS0xhY1J0aUlkWEZOdmdJakh0bDZyZkYta0hlVUhWVEZNaVJiTkVITEE?oc=5",
+     "source": "PcDeMaNo",
+     "date": "2026-12-29T11:00:21.000Z"
     },
     {
      "title": "Un robot de hockey de aire vence 7-0 al campeón profesional - MechatronicStore",
@@ -239,6 +190,12 @@
      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbnBuVlBqb3dRWm1YeEw1VE9IaUljQm1DcHM1OV9yVWcxLWozRzROSDB6ejBUY3U5b2x0a1N0T2xib05Gb0N0eXlKTzdoU1pIV1ptWkNOVklaZmhSQzJYVm81QzJwemhzVzBfSkc2bV9JalNJRGNrRk5GRUgxZmwwSnZUYVZoa1dLclRyeS1GU2NINnBCRElVMmt3NEs2WHAzcXhvbXF2dGt5YVlPaHZhUmg2dkRrWjd4MnZfVDZqRkdWZw?oc=5",
      "source": "El Salto",
      "date": "2026-12-29T09:05:00.000Z"
+    },
+    {
+     "title": "400 robots humanoides lavan los platos día y noche para aprender unos de otros. - Vietnam.vn",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPb2tVRkM4dVZkMnQzRVQtcHdFX2l2S2tLWXkxakZLWVFGcDhXeTc1cGtBWXZPUHlNcnA4TnBSOHROamJFeHQxdjhoYjFzWGVWel85Slh2Zk5RazQ4UnhzclhVdjBtWHUzX2RtYlR4TVRidUg1Y2Zzbjl0UDF5YU1vT0hFN1JaV2lrdllOdl95YzBWZw?oc=5",
+     "source": "Vietnam.vn",
+     "date": "2026-12-28T04:35:48.000Z"
     },
     {
      "title": "Unitree libera el código que enseña a su mano robótica a girar un bolígrafo - Cryptopolitan",
@@ -279,13 +236,7 @@
      "title": "Qué dicen los expertos sobre los drones de Cuba que Trump considera una amenaza (y cuál es la capacidad militar de la isla) - El Comercio Perú",
      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPWkZfWjBjdi1JZmI3MmhNYm5rZUFzVVJ0alp6QmJ1X1NHSzNVNnlST3lZM1l2Uy1XTE1uR0tiOWEyd3BGenh0MHlnS1FPRmpINTNmUjYzVkx6by1sYlJFSThEZDloaEdCYThDaUxwSjFRazdlR3p6OWFTTm1hckVvdkw5YTNMcEtMdnhTWFloeU9kcXFWWlZMR1NXYWptVU1mdms0TENZSDZYeGhnbEI0ZTZ4QW9kTy1PN3BhOHhJbTktSm92dkVVdDVTdDdnTTQtNFZmWGFkbE5FM0FlX3VoNUlrQWI0cXY3YXRRMFRuc3lrc2c2TUhPM0ttaGtHeWNBb0HSAZYCQVVfeXFMT3ZPblp0M1VkWTVabE1ENm8yOWxVR0U1d3F2dWx6akhaNW1aN0pqTnF6QWpoWWhza0pyWU1feENJVHJnTlhfcHF3MlBOU0YtQnNvZHlzVG5DNjZIbGotRHJ1cVJWcHl3OG5ObDNhZjVQczJRREZKUVpsVTB2SGFleXdLRUpRRmZsbC1rRGtFeWNENG03V1FMR1Y0aXdNc1ZaaXgtQ3lUS1U2b29ycWZnVnJjUU9rQmY4bzgxNC1RaXNWclk2cDNCeXpQMnNRc002Y3pCVTFkNDlQUnh2ZzFvOFpUdjB2eDRTSHNQcTVBajhxZ05BQ3doejFvdjYxbkdPNzdLa09iZXFLQTBTdEhEVVRkZXJfQ0E?oc=5",
      "source": "El Comercio Perú",
-     "date": "2026-12-29T01:14:55.000Z"
-    },
-    {
-     "title": "Trump asegura que Cuba ha desarrollado un programa de armamento con drones y misiles - El Comercio Perú",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQSndURm1KWW10T2RFcEZqaktWcVBfV3MxUzNVY0hwT0R1eVo0N2kyQmM2NVBuMkNyaXpjUTY1djk4czAzRDIwZTFPVFBsUlRidFZNQTRHRnAwXzVvbURlNWtuZGpqVkwtS2tyN1BhQUlkMmVjNXdIT1prWVNlZVNIYXpVX3JBSm9qSEpPc2RnUmNVQkkzRjN4UmFDZThaRTlSYTRNUTQxcDJWY1RpeDJHSmFZU3FPUGxidWtLcmhBRFRWVHFo0gHYAUFVX3lxTFBqNG02amdwR2xheFpDMmVsNGZsZGR2cnJQY3dWOEhYZjdtVDRfT3RlbUZaVDBBSWc4Tmp2MlVnVWhxUUU0SjlzTzBaOGFaYVVWM0NsVUVYNGdxUFpNcUx6Qy1Lc0d6U2Y4LXdUVWQ3NHpWMnlCY0JFQi1tVS1DaF9HWjdrNzBRTG8wOTdaYmVrUWlwdUlYRDFoaGxkOVN0RUhBN2lLcW5BR3JpVmdwcUxDXzVYaWM3eERfOG1fNjRObW4xc2JjR2NoZG00azRoX2JleWpIYjhlaw?oc=5",
-     "source": "El Comercio Perú",
-     "date": "2026-12-28T17:30:18.000Z"
+     "date": "2026-12-29T11:19:37.000Z"
     },
     {
      "title": "Jensen Huang obligó a Washington a tomarse en serio el asunto de China. Ahora llegan las consecuencias - CNN en Español",
@@ -298,6 +249,12 @@
      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxORmxHZUYydXRGYXY2dmxTUGNDSjJkbU5HUkE2MDBGQlhad1ZKMGVtXzBjeVZRejJHNVAxSkM3SEhUVzNJVTBDVDkwRjVCbWZkaEZHSXBMVEc0dFNTSDlaR2hhZjVITzEzUXV6X1RSS1RtUWgzZ21NNWNoTGtHSWM0TFdzRXRvTzAxaGgxelZwZjdoQ01QRUQtTlJkV3ROSGZLNVN6eFFKR041YnNkdXFZa2lQVTRFbF9mNzVxamJhOUxqUVVsVDNCYThDSC15Z1RNY1dFXzA3MA?oc=5",
      "source": "Gestión",
      "date": "2026-12-28T23:14:00.000Z"
+    },
+    {
+     "title": "Trump asegura que Cuba ha desarrollado un programa de armamento con drones y misiles - El Comercio Perú",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQSndURm1KWW10T2RFcEZqaktWcVBfV3MxUzNVY0hwT0R1eVo0N2kyQmM2NVBuMkNyaXpjUTY1djk4czAzRDIwZTFPVFBsUlRidFZNQTRHRnAwXzVvbURlNWtuZGpqVkwtS2tyN1BhQUlkMmVjNXdIT1prWVNlZVNIYXpVX3JBSm9qSEpPc2RnUmNVQkkzRjN4UmFDZThaRTlSYTRNUTQxcDJWY1RpeDJHSmFZU3FPUGxidWtLcmhBRFRWVHFo0gHYAUFVX3lxTFBqNG02amdwR2xheFpDMmVsNGZsZGR2cnJQY3dWOEhYZjdtVDRfT3RlbUZaVDBBSWc4Tmp2MlVnVWhxUUU0SjlzTzBaOGFaYVVWM0NsVUVYNGdxUFpNcUx6Qy1Lc0d6U2Y4LXdUVWQ3NHpWMnlCY0JFQi1tVS1DaF9HWjdrNzBRTG8wOTdaYmVrUWlwdUlYRDFoaGxkOVN0RUhBN2lLcW5BR3JpVmdwcUxDXzVYaWM3eERfOG1fNjRObW4xc2JjR2NoZG00azRoX2JleWpIYjhlaw?oc=5",
+     "source": "El Comercio Perú",
+     "date": "2026-12-28T17:30:18.000Z"
     },
     {
      "title": "Nvidia vs Anthropic: ¿quién dominará el sector de la IA en 2027? - Investing.com España",
@@ -329,12 +286,6 @@
      "date": "2026-12-23T17:33:26.000Z"
     },
     {
-     "title": "Syntec realizó webinar sobre análisis de vibraciones mediante el Método de Elementos Finitos - Electrominería",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQemMtNDVYYXFuTTVlVi1VRTVmSHRWRGpMV3R0anRLR3hQaDBacUhweWlVYmlxWkxNZmRwOFBJYlhULUdhbG9tTzNBOWtfRnNqSUVEcktXb254NU5GLWZHWEQtYU51a1hWbXlGczUxalVSMzlQWUJVMFBDUnNONWpBTTliNUNqUGZfOGFFRmhXQXp3aHo3SkJZcC1wdzcxRDVUVy1DUm1RQXVmdmF2bXROWFZwbVo0SXR1bGFj?oc=5",
-     "source": "Electrominería",
-     "date": "2026-12-22T20:37:19.000Z"
-    },
-    {
      "title": "IA en el transporte - ActuIA",
      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5wbkZKMUtCeGRNU1A1akR0SUJKUnZ0TWM0dGpWbG14aVJRM1oySTZza082a05vbnFUbHZiUElFYkphSFZEQmFNWUFTR0UyZWVuUnFPWkVMMlI?oc=5",
      "source": "ActuIA",
@@ -363,12 +314,24 @@
      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBkdjJGS0hscGE1SFFxUU16MHQ2dDhEWmp6ekFBMF9qTmRDVDlDS05QTGFsY0V1S0dIeGJPSHQzYlUyWlJzbWtOQVY0b2FTZUNW?oc=5",
      "source": "Portal Metropolitano",
      "date": "2026-12-26T10:03:49.000Z"
+    },
+    {
+     "title": "Fincantieri recibe 40 millones de euros del BEI para buques inteligentes - Data Portuaria",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYjhGVVZMcGpsYTlEemVBa3dqODhvZ0g5YzdPazU5VlZDTzgyU0hvNVZBeE5seFFyaktQOXEyZ185WWxOS2ktRFc1Y2dBSHREb3QtVWxsRm9hb2pjTlNkYTU3VmNVRzFONnFNcU4td1J0bDV2Unc1QU95OFYxYmFlbEh4RHplRmhJZ0xiVzRvOEM0bW5TNkRuelU4TWJCQzY3dm9Ed3JSWDBxaE0tbTJvR2FYckM0M3JGQW1r?oc=5",
+     "source": "Data Portuaria",
+     "date": "2026-12-28T18:30:20.000Z"
     }
    ]
   },
   "proyectos": {
    "title": "Mis proyectos",
    "items": [
+    {
+     "title": "Motores a reacción de Turquía: el camino de TEI y Kale - Envanter Medya",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9ZQ2N3YU16WUtWYkprWDVoTjVFM2JzT25nZXNFbEtYMWxvZHJSYnJRcXhlNFVZbWh1bFlGUXFwcU44bmVVdUdSaGQzbVRRTUFwVkdFVkhCSVRaaGNPZ2hYSlZrRm8tSGs3M3RXSzFHQXRNTy1TY19RX1J1VQ?oc=5",
+     "source": "Envanter Medya",
+     "date": "2026-12-29T21:37:38.000Z"
+    },
     {
      "title": "Diésel baja más de US$0,19 por galón en Honduras, mientras las gasolinas registran nuevos aumentos - Infobae",
      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdW1UNUJ3WWNvLXB2RzR2QkNBQVFrYmItdXlfNkpNNG9FUkRzUTRpS2VlclFpdzQ0VXBaQUJ2SFlhU3cyVGNyM004V0JfNGRHV0NGWXgta3BTSGhrUVdWU0c2M2l0azJHUV95ZURfQV9kTWdCSlFRVjRRR1UwVnM0aGF0ZjhMSnk0dXJtOGE5WDlFMExrRkdQM0xvVU03MEVFS1MwUzRmT2tVSElkNWN2ZW1qbEtFMkYxMkRwNFNqWTJhVDFtclF4WlhMZ0RxZkZwdndNYzhMSdIB8gFBVV95cUxQNm9TZ19QbTgxUWZMX2dRem1CcFlfbE9mVElKeTZXQXZybXdPLWpKVnFEemlFeHRXOHdTam1oZzQ1RGVyWEFwRUMxY1FzWVpPUHRpdjNPZEtpeW5LRXV4UTZRYUxQdDBGaGZyX0xaeDc3Mi1Gd0gxUTg2a2JIRHZqNk8yUEdralZiVXR1NldmcEpXR2RaQmx5dk45UHlidUFBV0paYmVDUWtHYVhDajJSTmlqRzBHUGduaVE0Nld5SlNQU3RNSnZxSGR5QkpCVTNJV0ZGZEdCV0RVcnRWZ3ZxQTFLUHk5Q2toV3o0OF8xSzJDdw?oc=5",
@@ -410,12 +373,6 @@
      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNME9tR0lNX0hyREV3bVl3a0FSbjVvelRwQXVrLWpaSmRKV1d2SEVwX0RkRXJVUGVkel9GTzFQZUtXNFdBR1NJYllNV0ZwRmlTQ1RRY2c1RklFMVB6R1dOX3h2SXVicDNwQm56RXZPTk52aERINHdianV1d2J6OWplX1AxZmlHRWo0NnlaT0cwVFBVRGdYR2s5UFFhUzRmUQ?oc=5",
      "source": "www.laprensa.hn",
      "date": "2026-12-26T17:13:51.000Z"
-    },
-    {
-     "title": "Diésel bajará más de L 5 desde el lunes 28 de diciembre en Honduras: ¿y las gasolinas? - Radio HRN",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPR01yX0x0VTMtWWM2Q1dSWWtMWl9NNjZkVEE2Vnhta19lYWwxNTh2ajdDSmpkZzBpUlFhd0FoRm1KZWdPQkE0UzhpZ3doYWJ3VnJKUEJXa0I3N1hTMzVWM2NBY0FhVXJRUGJrTkZtcjlFQ0FfQTBFNHJCZ1dWaTJJSmJUX1liRTFKcDI1WFI0SXVtREJIb1YyUnZzZFlxeHpqZ2VScGlsdDVBc2xRMnNXQVJfZVVWZHJFS1E?oc=5",
-     "source": "Radio HRN",
-     "date": "2026-12-26T16:46:52.000Z"
     }
    ]
   }
